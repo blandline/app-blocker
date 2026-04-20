@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  ios/Runner/Runner.entitlements
+
+  REQUIRED MANUAL STEP:
+  Open ios/Runner.xcworkspace in Xcode → Runner target → Signing & Capabilities:
+    1. Add "Family Controls" capability (adds com.apple.developer.family-controls)
+    2. Add "App Groups" capability → create "group.com.qrbrick.shared"
+
+  This file reflects those capabilities.
+-->
+<plist version="1.0">
+<dict>
+    <!-- Family Controls: enables Screen Time API for self-management (.individual auth) -->
+    <!-- NOTE: .individual does NOT require Apple entitlement approval -->
+    <key>com.apple.developer.family-controls</key>
+    <true/>
+
+    <!-- App Groups: shared UserDefaults between main app and extension -->
+    <key>com.apple.security.application-groups</key>
+    <array>
+        <string>group.com.qrbrick.shared</string>
+    </array>
+</dict>
+</plist>

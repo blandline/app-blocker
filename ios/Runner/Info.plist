@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  ios/Runner/Info.plist
+  Key usage descriptions for App Store review and system permission dialogs.
+-->
+<plist version="1.0">
+<dict>
+    <!-- App Identity -->
+    <key>CFBundleName</key>
+    <string>QRBrick</string>
+    <key>CFBundleDisplayName</key>
+    <string>QRBrick</string>
+    <key>CFBundleIdentifier</key>
+    <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+    <key>CFBundleVersion</key>
+    <string>$(FLUTTER_BUILD_NUMBER)</string>
+    <key>CFBundleShortVersionString</key>
+    <string>$(FLUTTER_BUILD_NAME)</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleSignature</key>
+    <string>????</string>
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
+
+    <!-- Minimum iOS version (Screen Time requires iOS 16) -->
+    <key>MinimumOSVersion</key>
+    <string>16.0</string>
+
+    <!-- ─── Usage Descriptions ──────────────────────────────── -->
+
+    <!-- Camera: required for QR code scanning -->
+    <key>NSCameraUsageDescription</key>
+    <string>QRBrick uses the camera to scan your printed QR code and unlock blocked apps.</string>
+
+    <!-- Face ID: used for strict mode PIN confirmation -->
+    <key>NSFaceIDUsageDescription</key>
+    <string>QRBrick uses Face ID to confirm emergency unlock actions.</string>
+
+    <!-- Photo Library (write): for saving QR code image -->
+    <key>NSPhotoLibraryAddUsageDescription</key>
+    <string>QRBrick can save your QR code to your photo library for easy printing.</string>
+
+    <!-- ─── Screen Time / Family Controls ──────────────────── -->
+    <!-- The app uses .individual authorization — no child monitoring -->
+    <!-- No additional keys needed; FamilyControls is declared in entitlements -->
+
+    <!-- ─── Flutter & iOS System Keys ────────────────────────── -->
+    <key>UIMainStoryboardFile</key>
+    <string>Main</string>
+    <key>UILaunchStoryboardName</key>
+    <string>LaunchScreen</string>
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+    <key>UISupportedInterfaceOrientations~ipad</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+        <string>UIInterfaceOrientationPortraitUpsideDown</string>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+    <key>UIViewControllerBasedStatusBarAppearance</key>
+    <false/>
+    <key>CADisableMinimumFrameDurationOnPhone</key>
+    <true/>
+    <key>UIApplicationSupportsIndirectInputEvents</key>
+    <true/>
+
+    <!-- Allowed arbitrary loads for local dev only (remove for production) -->
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsLocalNetworking</key>
+        <true/>
+    </dict>
+</dict>
+</plist>

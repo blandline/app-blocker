@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QRBrick</string>
+    <string name="accessibility_service_description">QRBrick uses Accessibility Service as a fallback method to detect when a blocked app is launched, so it can display the blocking screen. This is only active when you have a vault locked.</string>
+</resources>

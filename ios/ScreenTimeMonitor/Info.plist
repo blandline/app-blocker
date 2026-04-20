@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  ios/ScreenTimeMonitor/Info.plist
+  Extension bundle info for the DeviceActivityMonitor extension.
+
+  IMPORTANT: Set the NSPrincipalClass to your monitor class name.
+  The extension point identifier must be com.apple.deviceactivity.monitor.
+-->
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>ScreenTimeMonitor</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.qrbrick.qrbrick.ScreenTimeMonitor</string>
+    <key>CFBundleVersion</key>
+    <string>$(FLUTTER_BUILD_NUMBER)</string>
+    <key>CFBundleShortVersionString</key>
+    <string>$(FLUTTER_BUILD_NAME)</string>
+    <key>CFBundlePackageType</key>
+    <string>XPC!</string>
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
+
+    <key>MinimumOSVersion</key>
+    <string>16.0</string>
+
+    <!-- The NSPrincipalClass must match the Swift class name of your DeviceActivityMonitor -->
+    <key>NSPrincipalClass</key>
+    <string>ScreenTimeMonitor</string>
+
+    <!-- Extension point declaration -->
+    <key>NSExtension</key>
+    <dict>
+        <key>NSExtensionPointIdentifier</key>
+        <string>com.apple.deviceactivity.monitor</string>
+    </dict>
+</dict>
+</plist>

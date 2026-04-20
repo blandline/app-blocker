@@ -1,0 +1,44 @@
+# Dart/Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+pubspec.lock
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Podfile.lock
+
+# Android
+android/.gradle/
+android/captures/
+android/gradlew
+android/gradlew.bat
+android/local.properties
+android/key.properties
+
+# macOS
+macos/Flutter/GeneratedPluginRegistrant.swift
+
+# Generated
+*.g.dart
+*.freezed.dart
+
+# Environment
+.env
+*.env.*
+
+# OS
+.DS_Store
+Thumbs.db
